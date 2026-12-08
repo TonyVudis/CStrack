@@ -93,7 +93,6 @@ def lookup(steam_id):
         flash("Couldnt find that Player - check Steam ID and make sure your account is public")
         return redirect(url_for('home'))
 
-    '''
     conn = get_db_connection(Db_password, Db_user, Localhost, Db_name, Port)
     cur = conn.cursor()
     cur.execute(
@@ -103,7 +102,7 @@ def lookup(steam_id):
     conn.commit()
     cur.close()
     conn.close()
-    '''
+    
 
     return render_template('analysis.html', stats=leetresult, steaminfo=steamresult)
 
